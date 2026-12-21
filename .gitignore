@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+.venv/
+.env
+cornell_cache/
+runs/
+*.pt
+*.npy
+*.npz
+viz.png
+results.csv
+select_cfg.json
